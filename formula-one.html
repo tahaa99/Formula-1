@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&display=swap" rel="stylesheet">
+        <title>Formula One</title>
+
+        <style>
+            body {
+                background-image: url("f1-background.png");
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                background-size: cover;
+                background-color: #111;
+                height: 1000px;
+            }
+
+            .logo {
+                width: 60px;
+                background-color: rgba(255, 255, 255, 0.068);
+                border-radius: 10px;
+                padding: 0 9px;
+                margin-top: 25px;
+                margin-left: 20px;
+                backdrop-filter: blur(2px);
+                border: 0.5px; 
+                border: solid;
+                border-color: whitesmoke;
+                display: inline-block;
+            }
+
+            .logo_text {
+                font-family: 'Orbitron', sans-serif;
+                font-weight: 800;
+                margin-bottom: 30px;
+                vertical-align: middle;
+                margin-top: 0px;
+                margin-left: 10px;
+                font-size: 30px;
+                color: #e10600;
+                text-shadow: 0px 2px 2px black;
+                display: inline-block;
+            }
+
+            hr {
+                border: none;
+                height: 1px;
+                background: #e10600;
+            }
+
+            h1 {
+                font-family: 'Orbitron', sans-serif;
+                font-size: 44px;
+                font-weight: 800;
+                text-shadow: 0px 5px 2px black;
+                color: white;
+                margin-left: 40px;
+                margin-top: 0px;
+                padding: 0;
+            }
+
+            .inside-box {
+                font-family: 'Orbitron', sans-serif;
+                font-weight: 500;
+                font-size: 14px;
+                line-height: 1.6;
+                color: whitesmoke;
+                width: 400px;
+                margin-left: 40px;
+                margin-top: -10px;
+            }
+
+            .back-box {
+                background-color: rgba(0, 0, 0, 0.45);
+                border-radius: 10px;
+                margin-left: 260px;
+                margin-right: 150px;
+                margin-top: 100px;
+                width: 1000px;
+                border: 1px solid #e1060055;
+                backdrop-filter: blur(4px);
+                transition: 0.3s;
+            }
+
+            .back-box:hover {
+                box-shadow: 0px 0px 20px  #e1060055 ;
+            }
+
+            .back-box1 {
+                background-color: rgba(0, 0, 0, 0.45);
+                border-radius: 10px;
+                margin-left: 260px;
+                margin-right: 150px;
+                margin-top: 80px;
+                width: 1000px;
+                border: 1px solid #e1060055;
+                backdrop-filter: blur(4px);
+                transition: 0.3s;
+            }
+
+            .back-box1:hover {
+                box-shadow: 0px 0px 20px  #e1060055 ;
+            }
+
+            .text {
+                display: inline-block;
+                margin-top: 0px;
+                margin-bottom: 30px;
+            }
+
+            .car {
+                width: 400px;
+                display: inline-block;
+                border-radius: 10px;
+                border: 1px solid #e10600;
+                margin-left: 50px;
+                margin-top: 60px;
+                margin-bottom: 0px;
+            }
+
+            table {
+                width: 600px;
+                margin: 40px 0 40px 40px;
+                border-collapse: collapse;
+                color: white;
+                font-family: 'Orbitron', sans-serif;
+                font-weight: 500;
+                font-size: 14px;
+                background-color: rgba(255, 255, 255, 0.068);
+                display: inline-table;
+                vertical-align: middle;
+            }
+
+            th {
+                border: 1px solid #e1060055;
+                background-color: rgba(225, 6, 0, 0.5);
+                padding: 12px;
+                text-align: left;
+            }
+
+            td {
+                border: 1px solid #ffffff28;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 12px;
+                text-align: left;
+            }
+
+            .engine-img {
+                display: inline-block;
+                width: 240px;
+                border: 1px solid #e10600;
+                border-radius: 10px;
+                height: 200px;
+                margin-left: 30px;
+                margin-right: 20px;
+                vertical-align: middle;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div>
+            <div style="display: inline-block;">
+                <img class="logo" src="f1-logo.png" alt="Logo">
+            </div>
+
+            <p class="logo_text">Formula 1</p>
+            <hr>
+
+        </div>
+        <div class="back-box">
+            <div class="text">
+                <h1>Formula One</h1>
+                <p class="inside-box">Formula One (F1) is the highest class of international single-seater car racing, governed by the FIA. The World Championship began in 1950, and today the season is a series of Grands Prix held on circuits and city streets around the world.</p>
+            </div>
+
+            <img class="car" src="f1-car.jpg" alt="F1 Car">
+        </div>
+
+        <div class="back-box1">
+            <table>
+                    <tr>
+                        <th>Racing Feature</th>
+                        <th>Specification & Technology</th>
+                    </tr>
+
+                
+                    <tr>
+                        <td><strong>Power Unit</strong></td>
+                        <td>1.6-Litre V6 Turbo Hybrid</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Energy Recovery</strong></td>
+                        <td>ERS Recovers Energy Under Braking and From Exhaust Heat</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Top Speed</strong></td>
+                        <td>Over 350 km/h</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Aerodynamics</strong></td>
+                        <td>Front/Rear Wings and DRS for Downforce and Overtaking</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Governing Body</strong></td>
+                        <td>FIA (World Championship Since 1950)</td>
+                    </tr>
+            </table>
+
+            <img class="engine-img" src="f1-engine.jpg" alt="F1 Engine">
+        </div>
+    </body>
+</html>
